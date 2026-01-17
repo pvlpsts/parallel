@@ -1,0 +1,9 @@
+﻿  sum_seq.cpp
+C:\Users\Omen 16-C0004UR\Рабочий стол\Учёба\Параллельное программирование\Lab2\Lab2\sum_seq.cpp(11,23): warning C4018: <: несоответствие типов со знаком и без знака
+C:\Users\Omen 16-C0004UR\Рабочий стол\Учёба\Параллельное программирование\Lab2\Lab2\sum_seq.cpp(20,23): warning C4018: <: несоответствие типов со знаком и без знака
+  Создание кода
+  0 of 433 functions ( 0.0%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  Создание кода завершено
+  Lab2.vcxproj -> C:\Users\Omen 16-C0004UR\Рабочий стол\Учёба\Параллельное программирование\Lab2\Release\Lab2.exe
